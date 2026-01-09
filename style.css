@@ -14,6 +14,7 @@ body {
     background-color: #ffffff;
     padding-top: 50px;
     text-decoration: none;
+    width: 100%;
 
 }
 
@@ -51,26 +52,100 @@ body {
     color: #000000;
     font-weight: bold;
 }
-.access-button {
+.btn {
     border-radius:5px;
     padding: 14px 24px;
     background-color: #30B868;
     height:44px;
-    width: 160px;
-    display: flex;
+    min-width: 170px;
+    display: inline-flex;
     font-size: 16px;
     font-weight: semi-bold;
     color: #FFFFFF;
     border: none;
     margin-right: 120px;
     padding: 10px 16px;
-    
+    white-space: nowrap;
 }
 
-.access-button a {
+.btn a {
     color: #ffffff;
     text-decoration: none;
     margin: auto;
     
+}
+
+#banner {
+    position: relative;
+    height: calc(100vh - 94px);
+    background-image: url(./assets/hero-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    text-align: center;
+    color: #ffffff;
+}
+.banner-content h6.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #ffffff;
+    color: #30B868;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.banner-content h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.banner-content h1 span {
+    color: #30B868;
+}
+
+.banner-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 720px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+    
+}
+.banner-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.banner-buttons a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-secondary {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
 }
 
