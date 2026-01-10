@@ -129,6 +129,7 @@ body {
     gap: 20px;
     justify-content: center;
     text-decoration: none;
+    align-items: center;
 }
 
 .banner-buttons a {
@@ -138,6 +139,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 10px;
 }
 
 .btn-secondary {
@@ -147,5 +149,65 @@ body {
     border-radius: 6px;
     text-decoration: none;
     font-weight: 600;
+}
+
+/* Problem Section */
+.problem {
+  padding: 80px 20px;
+  background: #fff;
+  text-align: center;
+  margin-left:120px ;
+  margin-right:120px ;
+}
+
+.problem h2 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #6b7280;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.problem-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  height: 300px;
+  width: 1660px;
+}
+
+.card {
+  background: #fff;
+  padding: 32px 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  background: #ff5a5a;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: semi-bold;
+}
+
+.card p {
+  color: #6b7280;
+  font-size: 16px;
 }
 
