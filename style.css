@@ -111,20 +111,21 @@ body {
     color: #ffffff;
 }
 .banner-content h6.badge {
-    display: inline-block;
-    padding: 8px 16px;
+    display: inline-flex;
+    padding: 8px 12px;
     background: #ffffff;
     color: #30B868;
     border-radius: 20px;
-    font-size: 14px;
+    font-size: 16px;
     margin-bottom: 24px;
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 16px;
+  gap: 14px;
+  margin: auto;
+  padding: 8px 12px;
   background: #ffffff;
   color: #30B868;
   border-radius: 999px;
@@ -134,8 +135,8 @@ body {
 
 .ring-wrapper {
   position: relative;
-  width: 32px;   
-  height: 32px;
+  width: 16px;   
+  height: 16px;
   flex-shrink: 0;
 }
 
